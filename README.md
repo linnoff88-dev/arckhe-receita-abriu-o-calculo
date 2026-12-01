@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![A Receita abriu a conta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/index.html)
+[![A Receita abriu a conta](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/)
 
 ![A mesma compra, duas contas do imposto novo](guia/assets/notas.jpg)
 
