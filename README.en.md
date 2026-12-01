@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![The new tax math is open](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/)
+[![The new tax math is open](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/)
 
 ![Same purchase, two bills for the new tax](guia/assets/notas-en.jpg)
 
@@ -14,7 +14,7 @@ A free, unofficial ARCKHÉ explainer about what happened in November 2026: the R
 
 **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/** (also in [English](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/) and [Spanish](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/))
 
-Want to run the calculation with your own sales? The **Calculadora aberta** kit runs the Receita Federal program on your computer: **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/calculadora-da-reforma/guia/en/**. Without installing anything, the Receita Federal also offers an [online calculator](https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora) (in Portuguese).
+Want to run the calculation with your own sales? The **Calculadora aberta** kit runs the Receita Federal program on your computer: **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/**. Without installing anything, the Receita Federal also offers an [online calculator](https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora) (in Portuguese).
 
 ## Source
 

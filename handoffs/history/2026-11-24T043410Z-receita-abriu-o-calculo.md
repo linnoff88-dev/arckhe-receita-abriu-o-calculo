@@ -19,7 +19,7 @@
 - Ângulos: lives1 quem vende; lives3 quem compra; lives4 sistema de notas; lives8 contador/pequeno empresário.
 
 ## Não fazer (restrições e travas)
-- Números só do FATOS.md; nunca dizer que 8,8% ou 11,3% é a alíquota — fonte: ~/projetos/explicavideos/textos/receita-abriu-o-calculo/FATOS.md
+- Números só do FATOS.md; nunca dizer que 8,8% ou 11,3% é a alíquota — fonte: ~/projetos/explicavideos/textos/arckhe-receita-abriu-o-calculo/FATOS.md
 - Sem logo da Receita/governo/GitHub — fonte: CLAUDE.md
 - Nunca "comenta PALAVRA" — fonte: ~/projetos/rtex/producao/pedidos-calculadora/lives1.txt
 - Não reenviar avatar ao HeyGen; não trocar plano — fonte: ~/.claude/CLAUDE.md

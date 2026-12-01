@@ -2,6 +2,7 @@
 
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>La Receita abrió el cálculo del nuevo impuesto: la misma compra da R$ 56,76 o R$ 72,88</title>
@@ -14,29 +15,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -93,7 +94,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -127,10 +128,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -155,7 +156,7 @@
   .fonteof p{margin:0;font-size:.95rem;flex:1;min-width:220px}
   .fonteof small{display:block;color:var(--mut);font-size:.85rem}
   .proj{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:22px}
-  body.light .proj{border-color:#EAB308}
+  body.light .proj{border-color:#6C67BD}
   .proj img{width:100%;border-radius:12px;display:block;border:1px solid var(--line)}
   .proj h3{font-size:1.3rem;margin-bottom:.4em}
   .proj p{color:var(--mut);margin:.4em 0}
@@ -185,7 +186,7 @@
 <a class="sec opt" href="#base">Fuentes</a>
 <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
 <button aria-label="Cambiar tema" class="tgl" id="themeToggle" title="Cambiar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/receita-abriu-o-calculo" rel="noopener" target="_blank">Código</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-receita-abriu-o-calculo" rel="noopener" target="_blank">Código</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -202,7 +203,7 @@
 <a class="btn ghost" href="#comecar">Comprobar mis ventas</a>
 </div>
 </div>
-<figure><img alt="La Receita abrió la cuenta: la misma compra da R$ 56,76 o R$ 72,88 de impuesto nuevo" src="../assets/banner-es.jpg"/></figure>
+<figure><img alt="La Receita abrió la cuenta: la misma compra da R$ 56,76 o R$ 72,88 de impuesto nuevo" src="../assets/../capa/capa.png"/></figure>
 </div>
 </header>
 <main>
@@ -213,7 +214,7 @@
 </div>
 <span class="chip">En una frase</span>
 <p><strong>La Receita Federal abrió al público el programa que calcula los nuevos impuestos de la reforma tributaria</strong>: la CBS (federal, en lugar del PIS y de Cofins), el IBS (de los estados y municipios) y el Impuesto Selectivo (que grava bebidas, cigarrillos y otros productos). El programa ya se podía descargar desde la Plataforma CBS desde 2025; la novedad de noviembre es que se publicó en GitHub, con cada versión y cada corrección a la vista de todos, y cualquiera puede ejecutarlo y comprobar los resultados. Esta página explica qué pasó en noviembre, muestra la misma compra calculada con la alícuota del ejemplo de la Receita (8,8%, solo un número de prueba) y con la recomendada por el TCU (11,3%, aún no votada), y cuenta qué cambia para ti. Solo tienes que leer; si quieres hacer el cálculo, encontrarás cómo en <a href="#comecar">«Compruébalo tú mismo»</a>.</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="La Receita abrió la cuenta del impuesto nuevo: las dos cuentas, línea de tiempo, quien compra, quien vende, contador, compruébalo tú" loading="lazy" src="../assets/banner-grade-es.jpg" style="width:100%;display:block"/></figure>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="La Receita abrió la cuenta del impuesto nuevo: las dos cuentas, línea de tiempo, quien compra, quien vende, contador, compruébalo tú" loading="lazy" src="../assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="notas"><div class="wrap">
 <span class="chip">Los dos cálculos</span>
@@ -311,12 +312,12 @@
 <p class="sub">Hay dos opciones: la calculadora online de la Receita, para una venta a la vez, sin instalar nada; y el kit gratuito <strong>Calculadora abierta</strong>, para comparar muchas ventas con tu sistema, con ayuda de una IA en tu computadora (Claude Code o Codex) o de tu equipo de TI.</p>
 <div class="card" style="margin-bottom:16px"><h3>🌐 Sin instalar nada: la calculadora online de la Receita</h3><p>La Receita mantiene la misma calculadora en un sitio web, sin iniciar sesión. El 24/11/2026 ejecutaba la versión 1.7.2, la misma que la del código abierto. Allí puedes calcular una venta a la vez, y los datos que escribas se envían al sitio de la Receita.</p><p style="margin-top:12px"><a class="btn ghost" href="https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora" rel="noopener" target="_blank">Abrir la calculadora online de la Receita</a></p></div>
 <div class="proj">
-<a href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/calculadora-da-reforma/guia/es/" rel="noopener" target="_blank"><img alt="Calculadora abierta: comprueba si tu sistema calcula correctamente la CBS y el IBS" loading="lazy" src="../assets/calculadora-es.jpg"/></a>
+<a href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/" rel="noopener" target="_blank"><img alt="Calculadora abierta: comprueba si tu sistema calcula correctamente la CBS y el IBS" loading="lazy" src="../assets/calculadora-es.jpg"/></a>
 <div>
 <h3>🧮 Calculadora abierta: prueba el motor oficial</h3>
 <p>La guía explica, en lenguaje sencillo, cómo pedirle a la IA que ejecute la calculadora, haga los dos cálculos y compare cada artículo con tu sistema, marcando «igual» o «diferente».</p>
 <p>También puedes compartirla con tu equipo de TI o con el proveedor del sistema de facturación.</p>
-<p style="margin-top:14px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/calculadora-da-reforma/guia/es/" rel="noopener" target="_blank">Abrir la guía de la Calculadora abierta</a></p>
+<p style="margin-top:14px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/" rel="noopener" target="_blank">Abrir la guía de la Calculadora abierta</a></p>
 </div>
 </div>
 </div></section>
@@ -351,7 +352,7 @@
 <div class="wrap">
 <div class="pill">Fuente: código abierto de la Receita Federal</div><div class="pill">Explicación gratuita y no oficial</div><div class="pill">PT · EN · ES</div>
 <p style="margin-top:18px">La Receita abrió el cálculo · explicación del ARCKHÉ, no oficial, sobre el código abierto de la Receita Federal · gratis en ARCKHÉ AI, directo en internet ·
-      <a href="https://github.com/linnoff88-dev/receita-abriu-o-calculo">linnoff88-dev/receita-abriu-o-calculo</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-receita-abriu-o-calculo">linnoff88-dev/receita-abriu-o-calculo</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
@@ -368,4 +369,5 @@
   })();
 </script>
 </body>
-<link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/" hreflang="es" rel="alternate"/></head></html>
+<link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head></html>

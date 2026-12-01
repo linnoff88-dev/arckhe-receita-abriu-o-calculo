@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <title>Nota em janeiro</title>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   *{box-sizing:border-box}
-  html,body{margin:0;background:#0c0c10}
-  body{width:1400px;height:820px;color:#e9e9ee;font-family:Inter,sans-serif;position:relative;overflow:hidden}
+  html,body{margin:0;background:#0a0a14}
+  body{width:1400px;height:820px;color:#e8e6e0;font-family:Inter,sans-serif;position:relative;overflow:hidden}
   .glow{position:absolute;inset:-30% -10% auto auto;width:70%;height:700px;background:radial-gradient(closest-side,rgba(250,204,21,.16),transparent 70%)}
   h1{font:800 42px/1.1 Sora,sans-serif;letter-spacing:-.02em;margin:0;position:absolute;left:60px;top:40px;right:60px}
-  h1 b{color:#FACC15}
+  h1 b{color:#6C67BD}
   .sub{position:absolute;left:60px;top:110px;font-size:20px;color:#a8a8b3;right:60px}
   .row{position:absolute;left:60px;right:60px;top:165px;display:flex;gap:40px;align-items:flex-start}
   .foto{width:330px;flex:none}
@@ -33,9 +34,9 @@
   .g.t b{font:800 30px Sora,sans-serif;letter-spacing:-.02em;white-space:nowrap;text-align:right}
   .g{grid-template-columns:1fr 140px 135px 150px}
   .g.t b::before{content:attr(data-l);display:none}
-  .g.t b.y{background:linear-gradient(transparent 55%,#FACC15 55%)}
+  .g.t b.y{background:linear-gradient(transparent 55%,#6C67BD 55%)}
   .foot{position:absolute;left:60px;right:60px;bottom:26px;display:flex;justify-content:space-between;gap:30px;font-size:16px;color:#a8a8b3}
-  .foot b{color:#FACC15;font-family:Sora;white-space:nowrap}
+  .foot b{color:#6C67BD;font-family:Sora;white-space:nowrap}
   body.v{width:760px;height:auto;padding:44px 36px 34px;overflow:visible}
   body.v h1,body.v .sub,body.v .row,body.v .foot{position:static}
   body.v h1{font-size:38px}
@@ -53,7 +54,36 @@
   body.v .g.t b::before{display:block;font:600 13px Sora,sans-serif;letter-spacing:.06em;color:#6b6b76;margin-bottom:4px}
   body.v .g.t b{font-size:26px}
   body.v .foot{margin-top:28px;flex-direction:column;gap:8px;font-size:15px}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <div class="glow"></div>

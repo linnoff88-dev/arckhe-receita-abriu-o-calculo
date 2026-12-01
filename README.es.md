@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![La Receita abrió la cuenta](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/)
+[![La Receita abrió la cuenta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/)
 
 ![La misma compra, dos cuentas del impuesto nuevo](guia/assets/notas-es.jpg)
 
@@ -14,7 +14,7 @@ Un explicativo gratuito y no oficial de ARCKHÉ sobre lo que ocurrió en noviemb
 
 **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/** (también en [inglés](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/) y [español](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/))
 
-¿Quieres hacer los cálculos con tus ventas? El kit **Calculadora aberta** pone en marcha en tu computadora el programa de la Receita: **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/calculadora-da-reforma/guia/es/**. Sin instalar nada, la Receita también tiene la [calculadora en línea](https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora) (en portugués).
+¿Quieres hacer los cálculos con tus ventas? El kit **Calculadora aberta** pone en marcha en tu computadora el programa de la Receita: **https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/**. Sin instalar nada, la Receita también tiene la [calculadora en línea](https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora) (en portugués).
 
 ## Fuente
 

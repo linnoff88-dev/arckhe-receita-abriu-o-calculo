@@ -17,7 +17,7 @@ Vídeo lives1 publicado e embutido no guia. A fase 2 é feita pelo vigia continu
 
 ## Decisões
 - Hero = banner.jpg (padrão); imagem das notas abre a seção #notas; banner-grade abaixo do #resumo.
-- Vídeo segue a mesma cadeia da calculadora (roda.sh copiado em textos/receita-abriu-o-calculo/).
+- Vídeo segue a mesma cadeia da calculadora (roda.sh copiado em textos/arckhe-receita-abriu-o-calculo/).
 
 ## Não fazer (restrições e travas)
 - Logo da Receita nunca no vídeo nem em imagem de IA — fonte: CLAUDE.md
@@ -28,7 +28,7 @@ Vídeo lives1 publicado e embutido no guia. A fase 2 é feita pelo vigia continu
 ## Arquivos alterados
 - `guia/index.html`, `guia/en/index.html`, `guia/es/index.html`, `README*.md`, `.github/workflows/pages.yml` (v4), `CLAUDE.md` (lição)
 - `guia/assets/banner*.jpg`, `guia/assets/quem-*.jpg`
-- Fora: `~/projetos/explicavideos/textos/receita-abriu-o-calculo/{FATOS.md,regras-comuns.md,roda.sh,avatar-fila.sh}`, `~/projetos/explicavideos/textos/receita-abriu-o-calculo-lives1/{pedido.txt,regras.md,CONTINUAR.md}`
+- Fora: `~/projetos/explicavideos/textos/arckhe-receita-abriu-o-calculo/{FATOS.md,regras-comuns.md,roda.sh,avatar-fila.sh}`, `~/projetos/explicavideos/textos/receita-abriu-o-calculo-lives1/{pedido.txt,regras.md,CONTINUAR.md}`
 
 ## Memória e regras duráveis tocadas
 - `CLAUDE.md` — lição: seguir a skill inteira (banner + personagem)
