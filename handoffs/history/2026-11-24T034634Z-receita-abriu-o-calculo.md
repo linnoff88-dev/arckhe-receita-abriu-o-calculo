@@ -9,7 +9,7 @@ Projeto ~/projetos/receita-abriu-o-calculo (repo linnoff88-dev/receita-abriu-o-c
 ## Estado aceito
 - [confirmed] Guia PT/EN/ES no ar — evidência: commit 9bc3881; fetch das 3 URLs → 200 com texto novo
 - [confirmed] Revisor independente: R1 7 reprovado, R2 7 reprovado, R3 8 aprovado — evidência: ~/projetos/wifi/revisor-falhas.md e revisor-nota.py
-- [confirmed] Portal publicado — evidência: portal 3b9292b, ARCKHÉbuscas 5071f9a, ARCKHÉpro 209e173
+- [confirmed] Portal publicado — evidência: portal 3b9292b, ARCKHÉbuscas 5071f9a, ARCKHÉ AI 209e173
 - [confirmed] Tópico ARCKHÉ.VIBE https://t.me/c/3650752323/4364, MENU msg 4380 — evidência: saída do postar_topico.py
 - [confirmed] Críticas do Nei (banner, personagem) registradas como dono — evidência: ~/projetos/wifi/revisor-falhas.md
 
@@ -35,7 +35,7 @@ Projeto ~/projetos/receita-abriu-o-calculo (repo linnoff88-dev/receita-abriu-o-c
 - `guia/index.html`, `guia/en/index.html`, `guia/es/index.html` — página
 - `kit/notas.html` — gerador da imagem das notas (?lang=, &v=1 vertical)
 - `README.md`, `README.en.md`, `README.es.md`, `CLAUDE.md`, `FALHAS.md`
-- Fora: `~/projetos/portal/src/{components/Portal.tsx,data/courses.ts,data/translated-courses.ts}`, `~/projetos/ARCKHÉpro-mono/packages/content-base/enrichment.json`, `~/projetos/output/posts-telegram/2026-11-24-receita-abriu-o-calculo.md`
+- Fora: `~/projetos/portal/src/{components/Portal.tsx,data/courses.ts,data/translated-courses.ts}`, `~/projetos/ARCKHÉ AI-mono/packages/content-base/enrichment.json`, `~/projetos/output/posts-telegram/2026-11-24-receita-abriu-o-calculo.md`
 
 ## Memória e regras duráveis tocadas
 - `CLAUDE.md` (deste repo) — lição: seguir a skill projetos-landing-guia inteira (banner + personagem)
