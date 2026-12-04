@@ -22,7 +22,7 @@ Quer rodar a conta com as suas vendas? O kit **Calculadora aberta** põe o progr
 
 O logotipo indica de onde vem a notícia e o código ([anúncio da Receita, 16/11/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria); [Portaria Cotec nº 342](https://www.in.gov.br/web/dou/-/portaria-cotec-n-342-de-12-de-novembro-de-2026-744398356)). Este explicativo é do ARCKHÉ AI, não da Receita, e ela não o revisou nem o endossa. Logotipo: arquivo de domínio público do [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Receita_Federal_do_Brasil.svg).
 
-Os números das duas contas vêm das medições do kit Calculadora aberta, rodadas em 23/11/2026 com a versão 1.7.2 do programa da Receita: [MEDICOES.md](https://github.com/linnoff88-dev/calculadora-da-reforma/blob/main/kit/MEDICOES.md).
+Os números das duas contas vêm das medições do kit Calculadora aberta, rodadas em 23/11/2026 com a versão 1.7.2 do programa da Receita: [MEDICOES.md](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma//blob/main/kit/MEDICOES.md).
 
 ---
 

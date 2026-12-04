@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![The new tax math is open](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/)
+[![The new tax math is open](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/en/)
 
 ![Same purchase, two bills for the new tax](guia/assets/notas-en.jpg)
 
@@ -22,7 +22,7 @@ Want to run the calculation with your own sales? The **Calculadora aberta** kit 
 
 The logo indicates where the news and code come from ([Receita Federal announcement, 16/11/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) (in Portuguese); [Cotec Ordinance No. 342](https://www.in.gov.br/web/dou/-/portaria-cotec-n-342-de-12-de-novembro-de-2026-744398356) (in Portuguese)). This explainer is by ARCKHÉ, not the Receita Federal; it has not been reviewed or endorsed by them. Logo: public-domain file from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Receita_Federal_do_Brasil.svg).
 
-The figures in both calculations come from measurements made with the Calculadora aberta kit, run on 23/11/2026 using version 1.7.2 of the Receita Federal program: [MEDICOES.md](https://github.com/linnoff88-dev/calculadora-da-reforma/blob/main/kit/MEDICOES.md).
+The figures in both calculations come from measurements made with the Calculadora aberta kit, run on 23/11/2026 using version 1.7.2 of the Receita Federal program: [MEDICOES.md](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma//blob/main/kit/MEDICOES.md).
 
 ---
 

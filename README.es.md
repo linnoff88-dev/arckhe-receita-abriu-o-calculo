@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![La Receita abrió la cuenta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/)
+[![La Receita abrió la cuenta](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/)](https://linnoff88-dev.github.io/arckhe-receita-abriu-o-calculo/guia/es/)
 
 ![La misma compra, dos cuentas del impuesto nuevo](guia/assets/notas-es.jpg)
 
@@ -22,7 +22,7 @@ Un explicativo gratuito y no oficial de ARCKHÉ sobre lo que ocurrió en noviemb
 
 El logotipo indica de dónde provienen la noticia y el código ([anuncio de la Receita, 16/11/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria) (en portugués); [Ordenanza Cotec n.º 342](https://www.in.gov.br/web/dou/-/portaria-cotec-n-342-de-12-de-novembro-de-2026-744398356) (en portugués)). Este explicativo es de ARCKHÉ, no de la Receita, y la institución no lo ha revisado ni avalado. Logotipo: archivo de dominio público de [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logo_Receita_Federal_do_Brasil.svg).
 
-Las cifras de los dos cálculos provienen de las mediciones del kit Calculadora aberta, realizadas el 23/11/2026 con la versión 1.7.2 del programa de la Receita: [MEDICOES.md](https://github.com/linnoff88-dev/calculadora-da-reforma/blob/main/kit/MEDICOES.md).
+Las cifras de los dos cálculos provienen de las mediciones del kit Calculadora aberta, realizadas el 23/11/2026 con la versión 1.7.2 del programa de la Receita: [MEDICOES.md](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma//blob/main/kit/MEDICOES.md).
 
 ---
 
